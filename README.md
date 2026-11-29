@@ -1,7 +1,7 @@
 # 二级 Python 上岸指南 · 90 集合集学习笔记
 
 <p align="center">
-  <img src="banner.svg" alt="banner" width="100%">
+  <img src="banner.png" alt="banner" width="100%">
 </p>
 
 <p align="center">
