@@ -7,13 +7,14 @@
 <p align="center">
   <a href="https://github.com/BUZAI946/-Python-/stargazers"><img src="https://img.shields.io/github/stars/BUZAI946/-Python-?style=flat-square&color=FFD43B" alt="stars"/></a>
   <a href="https://github.com/BUZAI946/-Python-/watchers"><img src="https://img.shields.io/github/watchers/BUZAI946/-Python-?style=flat-square&color=3776AB" alt="watchers"/></a>
-  <img src="https://img.shields.io/badge/license-personal--use%20only-orange?style=flat-square" alt="license"/>
+  <img src="https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY--NC--SA%204.0-2563EB?style=flat-square" alt="license"/>
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="python"/>
   <img src="https://img.shields.io/badge/coverage-P1--P90-10B981?style=flat-square" alt="coverage"/>
 </p>
 
 <p align="center">
-  <b>🎯 完全开源 · 自由取用</b><br>
+  <b>🎯 代码 MIT · 笔记 CC BY-NC-SA 4.0</b><br>
+  <sub>笔记可自由转载，请署名并勿用于商业用途</sub><br>
   <code>github.com/BUZAI946/-Python-</code>
 </p>
 
@@ -85,4 +86,33 @@
 
 ## 📜 License
 
-本项目仅用于个人备考学习，请勿传播、商业使用。如有侵权请联系删除。
+本项目采用**代码与内容分离的双许可**：
+
+| 范围 | 许可 | 你可以做什么 |
+| :--- | :--- | :--- |
+| **代码**：脚本、样式、构建工具、配置文件 | [MIT](./LICENSE) | 自由使用、修改、分发、**商用**，保留版权声明即可 |
+| **讲解文字与内容**：正文、题面、解析、说明文档 | [CC BY-NC-SA 4.0](./LICENSE-CONTENT.md) | 可转载、节选、翻译、改编，**必须署名**、**禁止商用**、**相同方式共享** |
+
+> 一句话：**代码随便拿去改、拿去做项目、甚至商用**；**把讲解内容搬去卖课 / 收费社群 / 带广告变现，需要先联系作者授权**。
+
+许可全文：[`LICENSE`](./LICENSE)（MIT）· [`LICENSE-CONTENT.md`](./LICENSE-CONTENT.md)（CC BY-NC-SA 4.0）
+
+## 🤝 致谢
+
+- **BUZAI946** —— 整理与开发
+- 测试环境：Python 3.10+ · Edge / Chrome
+- 鸣谢：所有开源贡献者与提出问题、帮忙纠错的朋友
+
+## 🆘 反馈 / 纠错
+
+| 渠道 | 适用场景 | 响应时间 |
+| :---: | :--- | :---: |
+| **[Issue](https://github.com/BUZAI946/-Python-/issues/new)** | 错别字 · 内容错误 · 改进建议（**最推荐**） | 1-3 天 |
+| **[Pull Request](https://github.com/BUZAI946/-Python-/pulls)** | 直接贡献内容或代码 | 2-5 天 |
+| **QQ：3214270981** | 私密沟通 · 紧急勘误 · 合作邀请 | 1-3 天 |
+
+> ⚠️ 加 QQ 前请务必在验证消息里注明「`-Python- + 反馈/纠错`」——不写明来意可能被忽略；广告 / 无关申请一律忽略。
+>
+> 💡 涉及具体页码 / 代码行号 / 复现步骤时，**优先用 Issue**，这样也能帮到后来遇到同样问题的人。
+>
+> 🔒 **隐私承诺**：QQ 仅用于必要沟通，不会被加入任何群、不会分享给第三方。
