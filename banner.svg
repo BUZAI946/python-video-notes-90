@@ -71,11 +71,9 @@
   </g>
 
   <!-- 底部 GitCode 主链接 -->
-  <g transform="translate(80, 562)">
-    <rect width="500" height="42" rx="10" fill="#3776AB"/>
-      </g>
-
-  <!-- GitHub 备份链接 -->
+  <!-- 页脚分隔线（原先这里有一个 500x42 的蓝色圆角矩形，
+       只覆盖「国内镜像」那一行，导致两行地址一行有底一行没底，已移除） -->
+  <line x1="80" y1="572" x2="520" y2="572" stroke="#1E3A5F" stroke-width="1"/>
   <text x="80" y="596" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#7C8BA8">国内镜像</text>
 <text x="146" y="596" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">gitcode.com/SUXI946/python-video-notes-90</text>
 <text x="80" y="624" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#7C8BA8">国际镜像</text>
