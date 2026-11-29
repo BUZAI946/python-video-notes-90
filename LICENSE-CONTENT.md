@@ -32,7 +32,7 @@
 
 如需商业使用这些内容，请先联系作者取得书面许可：
 
-- [提 Issue](https://github.com/BUZAI946/-Python-/issues/new)
+- [提 Issue](https://github.com/BUZAI946/python-video-notes-90/issues/new)
 - QQ：3214270981
 
 ## 关于原始课程内容

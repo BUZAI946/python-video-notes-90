@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BUZAI946/-Python-/stargazers"><img src="https://img.shields.io/github/stars/BUZAI946/-Python-?style=flat-square&color=FFD43B" alt="stars"/></a>
-  <a href="https://github.com/BUZAI946/-Python-/watchers"><img src="https://img.shields.io/github/watchers/BUZAI946/-Python-?style=flat-square&color=3776AB" alt="watchers"/></a>
+  <a href="https://github.com/BUZAI946/python-video-notes-90/stargazers"><img src="https://img.shields.io/github/stars/BUZAI946/python-video-notes-90?style=flat-square&color=FFD43B" alt="stars"/></a>
+  <a href="https://github.com/BUZAI946/python-video-notes-90/watchers"><img src="https://img.shields.io/github/watchers/BUZAI946/python-video-notes-90?style=flat-square&color=3776AB" alt="watchers"/></a>
   <img src="https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY--NC--SA%204.0-2563EB?style=flat-square" alt="license"/>
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="python"/>
   <img src="https://img.shields.io/badge/coverage-P1--P90-10B981?style=flat-square" alt="coverage"/>
@@ -15,7 +15,7 @@
 <p align="center">
   <b>🎯 代码 MIT · 笔记 CC BY-NC-SA 4.0</b><br>
   <sub>笔记可自由转载，请署名并勿用于商业用途</sub><br>
-  <code>github.com/BUZAI946/-Python-</code>
+  <code>github.com/BUZAI946/python-video-notes-90</code>
 </p>
 
 ---
@@ -103,11 +103,11 @@
 
 | 渠道 | 适用场景 | 响应时间 |
 | :---: | :--- | :---: |
-| **[Issue](https://github.com/BUZAI946/-Python-/issues/new)** | 错别字 · 内容错误 · 改进建议（**最推荐**） | 1-3 天 |
-| **[Pull Request](https://github.com/BUZAI946/-Python-/pulls)** | 直接贡献内容或代码 | 2-5 天 |
+| **[Issue](https://github.com/BUZAI946/python-video-notes-90/issues/new)** | 错别字 · 内容错误 · 改进建议（**最推荐**） | 1-3 天 |
+| **[Pull Request](https://github.com/BUZAI946/python-video-notes-90/pulls)** | 直接贡献内容或代码 | 2-5 天 |
 | **QQ：3214270981** | 私密沟通 · 紧急勘误 · 合作邀请 | 1-3 天 |
 
-> ⚠️ 加 QQ 前请务必在验证消息里注明「`-Python- + 反馈/纠错`」——不写明来意可能被忽略；广告 / 无关申请一律忽略。
+> ⚠️ 加 QQ 前请务必在验证消息里注明「`python-video-notes-90 + 反馈/纠错`」——不写明来意可能被忽略；广告 / 无关申请一律忽略。
 >
 > 💡 涉及具体页码 / 代码行号 / 复现步骤时，**优先用 Issue**，这样也能帮到后来遇到同样问题的人。
 >
