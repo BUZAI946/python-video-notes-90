@@ -73,11 +73,11 @@
   <!-- 底部 GitCode 主链接 -->
   <g transform="translate(80, 562)">
     <rect width="500" height="42" rx="10" fill="#3776AB"/>
-    <text x="250" y="28" font-family="'Courier New', monospace" font-size="20" font-weight="500" fill="#FFFFFF" text-anchor="middle">gitcode.com/SUXI946/-Python-</text>
-  </g>
+      </g>
 
   <!-- GitHub 备份链接 -->
-  <text x="80" y="624" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">github.com/BUZAI946/python-video-notes-90  (国际镜像)</text>
+  <text x="80" y="596" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">gitcode.com/SUXI946/python-video-notes-90   （国内镜像）</text>
+<text x="80" y="624" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">github.com/BUZAI946/python-video-notes-90   （国际镜像）</text>
 
   <!-- 右下角版本号 -->
   <text x="1200" y="624" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#475569" text-anchor="end">v3 · Aug 2026</text>
